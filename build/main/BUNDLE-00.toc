@@ -1,0 +1,3 @@
+([('main',
+   "/Users/junechen/PycharmProjects/June's cool game/dist/main",
+   'EXECUTABLE')],)
